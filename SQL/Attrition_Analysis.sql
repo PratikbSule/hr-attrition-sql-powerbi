@@ -1,3 +1,6 @@
+Alter table hr_attrition
+rename column ï»¿Age to Age;
+
 -- ============================================================================
 -- HR ATTRITION EXPLORATORY ANALYSIS (MYSQL)
 -- Creates a working staging table and breaks down attrition rates across
@@ -27,7 +30,7 @@ SELECT
     EnvironmentSatisfaction,
     MonthlyIncome,
     YearsAtCompany
-FROM hr_employee_attrition_raw;
+FROM hr_attrition;
 
 -- Verify total row count in staging table
 SELECT COUNT(*) FROM hr_staging;
