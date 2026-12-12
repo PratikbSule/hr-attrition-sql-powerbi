@@ -23,7 +23,6 @@ An end-to-end data analytics project examining employee turnover across **1,470 
 * **Overtime Impact:** Employees working overtime experienced a **30.53%** attrition rate, significantly outpacing non-overtime staff.
 * **Department Trends:** **Sales** recorded the highest department attrition rate (**20.63%**), followed closely by **Human Resources** at **19.05%**—both exceeding the company-wide benchmark.
 * **Role-Level Vulnerability:** **Sales Representatives** had the highest job-role turnover (**39.76%**), indicating acute early-career or quota-driven churn.
-*
 
 ---
 
